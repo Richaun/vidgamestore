@@ -13,9 +13,9 @@ A Spring Boot and MySQL backend for an online video game store.
 Java 17, Spring Boot, Spring Security, Spring Data JPA, MySQL, JUnit, Mockito
 
 ## Screenshots
-![Home page](screenshots/home.png)
-![Shopping cart](screenshots/cart.png)
-![Profile](screenshots/profile.png)
+![Home page](screenshot/home.png)
+![Shopping cart](screenshot/cart.png)
+![Profile](screenshot/profile.png)
 
 ## Interesting code
 Adding a game already in your cart raises its quantity instead of creating a second row.
