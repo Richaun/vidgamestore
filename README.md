@@ -43,3 +43,12 @@ else
 2. Search by game name
 3. Wishlist
 4. Product reviews and ratings
+
+## How it works
+```mermaid
+flowchart LR
+    W[Website or Insomnia] --> C[Controllers]
+    C --> S[Services]
+    S --> R[Repositories]
+    R --> D[(MySQL database)]
+```
