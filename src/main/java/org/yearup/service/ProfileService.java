@@ -18,4 +18,15 @@ public class ProfileService
     {
         return profileRepository.save(profile);
     }
+
+    public Profile getByUserId(int userId)
+    {
+        return profileRepository.findById(userId).orElse(null);
+    }
+
+    public Profile update(int userId, Profile profile)
+    {
+        profile.setUserId(userId);   // users can only change their own profile
+        return profileRepository.save(profile);
+    }
 }
